@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dark1367.github.io/klak-shop/sitemap.xml

@@ -1,0 +1,146 @@
+[
+  {
+    "id": "klak-75-pro",
+    "name": "KLAK 75 Pro",
+    "category": "keyboards",
+    "price": 12900,
+    "oldPrice": 0,
+    "short": "Алюминиевый корпус, gasket-mount и три режима подключения.",
+    "stock": {
+      "pokrovka": 4,
+      "sokol": 0
+    }
+  },
+  {
+    "id": "klak-tkl-silent",
+    "name": "KLAK TKL Silent",
+    "category": "keyboards",
+    "price": 9990,
+    "oldPrice": 0,
+    "short": "Бесшумные свитчи и шумоизоляция для офиса и ночной работы.",
+    "stock": {
+      "pokrovka": 2,
+      "sokol": 3
+    }
+  },
+  {
+    "id": "klak-65-air",
+    "name": "KLAK 65 Air",
+    "category": "keyboards",
+    "price": 8490,
+    "oldPrice": 0,
+    "short": "Компактная и лёгкая: помещается в рюкзак вместе с ноутбуком.",
+    "stock": {
+      "pokrovka": 0,
+      "sokol": 2
+    }
+  },
+  {
+    "id": "klak-full-office",
+    "name": "KLAK Full Office",
+    "category": "keyboards",
+    "price": 7990,
+    "oldPrice": 9390,
+    "short": "Полноразмерная с цифровым блоком для таблиц и бухгалтерии.",
+    "stock": {
+      "pokrovka": 3,
+      "sokol": 1
+    }
+  },
+  {
+    "id": "lime-linear",
+    "name": "Lime Linear ×70",
+    "category": "switches",
+    "price": 2490,
+    "oldPrice": 0,
+    "short": "Плавный линейный ход без щелчка, заводская смазка.",
+    "stock": {
+      "pokrovka": 10,
+      "sokol": 6
+    }
+  },
+  {
+    "id": "coral-tactile",
+    "name": "Coral Tactile ×70",
+    "category": "switches",
+    "price": 2690,
+    "oldPrice": 0,
+    "short": "Заметная «ступенька» в начале хода, удобно для текста.",
+    "stock": {
+      "pokrovka": 5,
+      "sokol": 0
+    }
+  },
+  {
+    "id": "ice-clicky",
+    "name": "Ice Clicky ×70",
+    "category": "switches",
+    "price": 2290,
+    "oldPrice": 2690,
+    "short": "Звонкий щелчок на каждое нажатие, как у старых клавиатур.",
+    "stock": {
+      "pokrovka": 8,
+      "sokol": 4
+    }
+  },
+  {
+    "id": "graphite-caps",
+    "name": "Кейкапы «Graphite»",
+    "category": "keycaps",
+    "price": 4290,
+    "oldPrice": 5190,
+    "short": "Плотный PBT с double-shot надписями, профиль Cherry.",
+    "stock": {
+      "pokrovka": 3,
+      "sokol": 2
+    }
+  },
+  {
+    "id": "lime-caps",
+    "name": "Кейкапы «Lime Pop»",
+    "category": "keycaps",
+    "price": 4590,
+    "oldPrice": 0,
+    "short": "Яркий лаймовый набор с тёмными модификаторами.",
+    "stock": {
+      "pokrovka": 0,
+      "sokol": 4
+    }
+  },
+  {
+    "id": "retro-caps",
+    "name": "Кейкапы «Retro Beige»",
+    "category": "keycaps",
+    "price": 4890,
+    "oldPrice": 0,
+    "short": "Бежевые кейкапы в духе компьютеров 80-х.",
+    "stock": {
+      "pokrovka": 2,
+      "sokol": 0
+    }
+  },
+  {
+    "id": "coil-cable",
+    "name": "Кабель-спираль «Coil»",
+    "category": "accessories",
+    "price": 1490,
+    "oldPrice": 0,
+    "short": "Витой кабель USB-C с авиаразъёмом, 1,5 м.",
+    "stock": {
+      "pokrovka": 12,
+      "sokol": 7
+    }
+  },
+  {
+    "id": "wrist-rest",
+    "name": "Подставка «Walnut»",
+    "category": "accessories",
+    "price": 2190,
+    "oldPrice": 0,
+    "short": "Подставка под запястья из массива ореха.",
+    "stock": {
+      "pokrovka": 4,
+      "sokol": 2
+    }
+  }
+]
